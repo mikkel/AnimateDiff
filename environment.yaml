@@ -2,7 +2,7 @@ name: animatediff
 channels:
   - conda-forge
 dependencies:
-  - python=3.11
+  - python=3.11.17
   - pip
   - pip:
     - --extra-index-url https://download.pytorch.org/whl/cu130
@@ -12,6 +12,7 @@ dependencies:
     - transformers==5.17.0
     - imageio==2.38.2
     - gdown==6.5.2
+    - soupsieve==4.1.4
     - einops==0.7.0
     - omegaconf==2.4.0
     - safetensors==0.8.0
